@@ -15,7 +15,6 @@ venv/
 ENV/
 
 # Ignore IDE specific files
-.vscode/
 .idea/
 
 # Ignore logs
@@ -45,7 +44,6 @@ poetry.lock
 Thumbs.db
 
 # Ignore any other environment-specific files or directories
-.env.local
 
 # Ignore dummy data
 app/dummy_data
@@ -55,3 +53,5 @@ staticfiles/
 
 # Ignore media files
 media/
+config.bat
+node_modules
